@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R3 Car Shop - Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #c40000 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+       .login-box {
+            background: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+            width: 350px;
+            text-align: center;
+        }
+       .login-box h2 {
+            color: #c40000; /* R3 Red */
+            margin-bottom: 5px;
+            font-size: 24px;
+        }
+       .login-box p {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+       .input-group {
+            position: relative;
+            margin: 15px 0;
+        }
+       .login-box input {
+            width: 100%;
+            padding: 12px 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+       .login-box input:focus {
+            outline: none;
+            border-color: #c40000;
+        }
+       .options {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin: 10px 0 20px 0;
+        }
+       .login-box button {
+            width: 100%;
+            padding: 12px;
+            background: #c40000;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+       .login-box button:hover {
+            background: #900000;
+        }
+       .error {
+            color: red;
+            font-size: 13px;
+            margin-top: 10px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>R3 CAR SHOP</h2>
+        <p>Management System Login</p>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+
+            <div class="options">
+                <label><input type="checkbox"> Remember Me</label>
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit">LOG IN</button>
+            <p class="error" id="errorMsg">Invalid Email or Password</p>
+        </form>
+    </div>
+
+    <script>
+
+        const users = {
+            "admin@r3shop.com": {pass: "admin123", role: "Admin"},
+            "mechanic@r3shop.com": {pass: "mech456", role: "Mechanic"},
+            "sales@r3shop.com": {pass: "sales789", role: "Sales"}
+        };
+
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+            const errorMsg = document.getElementById("errorMsg");
+
+            if(users[email] && users[email].pass === password){
+                alert("Login Successful! Welcome " + users[email].role);
+               
+                window.location.href = "div.html";
+            } else {
+                errorMsg.style.display = "block";
+            }
+        });
+    </script>
+</body>
+</html>

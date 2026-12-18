@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R3's Car Shop</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background: #111
+    color: white;
+  }
+
+  header {
+    background: #000;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #d71919; 
+  }
+  header h1 {
+    color: #d71919;
+    font-size: 40px;
+    font-style: italic;
+    text-shadow: 2px 2px #fff;
+  }
+  header p {
+    color: #fff;
+    margin-top: 5px;
+  }
+
+ 
+  nav {
+    background: #222;
+    text-align: center;
+    padding: 12px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    background: #333;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+  }
+  nav a:hover {
+    background: #d71919;
+    color: white;
+  }
+
+ 
+  .hero {
+    background: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8') center/cover no-repeat;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid #d71919;
+  }
+  .hero h2 {
+    background: rgba(0,0,0,0.7);
+    padding: 20px 40px;
+    border: 3px solid #d71919;
+    font-size: 35px;
+    color: white;
+  }
+
+ 
+  .container {
+    width: 90%;
+    margin: 30px auto;
+  }
+  .container h2 {
+    text-align: center;
+    color: #d71919;
+    margin-bottom: 20px;
+    font-size: 30px;
+  }
+  .products {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .card {
+    background: white;
+    color: #111;
+    width: 300px;
+    border: 3px solid #d71919;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(215,25,25,0.5);
+  }
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #111;
+    border-radius: 5px;
+  }
+  .card h3 {
+    margin: 10px 0;
+    color: #d71919;
+  }
+  .price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+  }
+  .btn {
+    display: block;
+    margin-top: 10px;
+    padding: 10px;
+    background: #d71919;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .btn:hover {
+    background: #000;
+    color: #fff;
+    border: 2px solid #d71919;
+  }
+
+  
+  footer {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 4px solid #d71919;
+    color: white;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>R3's CAR SHOP</h1>
+  <p>| Supra • Skyline • RX-7</p>
+</header>
+
+<nav>
+  <a href="div.html">Home</a>
+  <a href="supra.html">Supra</a>
+  <a href="skyline.html">Skyline</a>
+  <a href="rx.html">RX-7</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+  <h2>R3's CAR COLLECTION</h2>
+</div>
+
+<div class="container">
+  <h2>Featured Products</h2>
+  <div class="products">
+    
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8" alt="Supra MK4">
+      <h3>Supra MK4 Model</h3>
+      <p>1:24 Scale Diecast</p>
+      <p class="price">₱2,500</p>
+      <a href="div.html" class="btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493238792000-8113da705763" alt="Skyline R34">
+      <h3>Skyline R34 Poster</h3>
+      <p>High Quality Print</p>
+      <p class="price">₱800</p>
+      <a href="div.html" class="btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d" alt="RX-7">
+      <h3>RX-7 Keychain</h3>
+      <p>Rotary Engine Design</p>
+      <p class="price">₱350</p>
+      <a href="div.html" class="btn">Buy Now</a>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 R3's Carsss Shop | All rights reserved</p>
+</footer>
+
+</body>
+</html>

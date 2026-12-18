@@ -1,0 +1,192 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>R3's Car Shop</title> 
+<style> 
+* { box-sizing: border-box; } 
+body { 
+  margin: 0; 
+  font-family: Arial, sans-serif; 
+  background-color: #d8d8d8; 
+  color: #222; 
+  height: 100vh; 
+} 
+.browser { 
+  width: 100%; 
+  height: 100vh; 
+  margin: 0; 
+  background: white; 
+  border: none;
+  overflow-y: auto;
+} 
+		
+.topbar {
+  background: #000;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: flex-end;
+  border-bottom: 2px solid #d71919;
+}
+.logout-btn {
+  background: #d71919;
+  color: white;
+  border: 2px solid #fff;
+  padding: 6px 14px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+.logout-btn:hover {
+  background: #000;
+  border-color: #d71919;
+}
+
+
+header { padding: 20px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(135deg, #eeeeee, #ffffff); border-bottom: 3px solid #333; } 
+.logo { width: 45%; } 
+.logo h1 { font-size: 42px; margin: 0; color: #d71919; font-style: italic; text-shadow: 3px 3px #222; } 
+.logo p { margin: 5px; font-weight: bold; } 
+.welcome { width: 50%; text-align: center; } 
+.welcome h2 { font-size: 28px; } 
+
+nav { background-color: #222; padding: 10px; text-align: center; border-bottom: 4px solid #c40000; } 
+nav a { display: inline-block; background-color: #333; color: white; text-decoration: none; padding: 12px 25px; margin: 3px; border: 2px solid #111; border-radius: 5px; font-weight: bold; } 
+nav a:hover { background-color: #d71919; } 
+
+
+.layout { display: flex; gap: 15px; padding: 15px; } 
+main { width: 72%; } 
+aside { width: 28%; background-color: #fff4b5; border: 3px solid #777; padding: 15px; box-shadow: 5px 5px 0px #999; } 
+
+
+section, article { background-color: #f5f5f5; border: 3px solid #888; padding: 15px; margin-bottom: 15px; box-shadow: 5px 5px 0px #aaa; } 
+section h2, article h2 { text-align: center; margin-top: 0; } 
+
+
+.cars { display: flex; gap: 10px; justify-content: center; } 
+.car { width: 33.33%; border: 2px solid #333; background-color: white; text-align: center; padding: 10px; box-shadow: 4px 4px 0px #777; } 
+.car h3 { margin: 5px; } 
+.car img { width: 100%; height: 100px; object-fit: cover; border: 2px solid #333; } 
+
+
+table { width: 100%; border-collapse: collapse; background-color: white; } 
+th { background-color: #c91515; color: white; } 
+th, td { border: 2px solid #555; padding: 10px; text-align: center; } 
+
+
+form { background-color: #eeeeee; border: 3px solid #777; padding: 15px; margin-bottom: 15px; box-shadow: 5px 5px 0px #aaa; } 
+input[type="text"] { width: 70%; padding: 12px; border: 2px solid #555; } 
+input[type="submit"] { padding: 12px 20px; background-color: #d71919; color: white; border: 2px solid #333; cursor: pointer; } 
+
+
+.video { border: 3px solid #555; padding: 10px; background-color: #ddd; box-shadow: 5px 5px 0px #999; } 
+iframe { width: 100%; height: 220px; border: 3px solid #333; } 
+
+
+aside h2 { border-bottom: 2px solid #555; padding-bottom: 8px; } 
+aside li { margin: 12px 0; } 
+.social { font-size: 25px; text-align: center; } 
+
+ 
+footer { background-color: #222; color: white; text-align: center; padding: 20px; border-top: 4px solid #d71919; } 
+
+
+header, nav, section, article, aside, form, .video, .car { transform: perspective(500px) translateZ(0); } 
+</style> 
+</head> 
+<body> 
+<div class="browser"> 
+
+
+<div class="topbar">
+  <a href="login.html" class="logout-btn">Logout</a>
+</div>
+
+
+<header> 
+<div class="logo"> 
+<h1>R3's Car Shop</h1> 
+<p>SUPRA • SKYLINE • RX-7</p> 
+</div> 
+<div class="welcome"> 
+<h2>Welcome to R3's Car Shop</h2> 
+<p> Explore the legends of Japanese performance cars. </p> 
+</div> 
+</header> 
+
+ 
+<nav> 
+<a href="div.html">Home</a> 
+<a href="supra.html">Supra</a> 
+<a href="skyline.html">Skyline</a> 
+<a href="rx.html">RX-7</a> 
+<a href="gallery.html">Gallery</a> 
+<a href="contact.html">Contact</a> 
+</nav> 
+
+
+<div class="layout"> 
+<main> 
+<section> 
+<h2>About R3</h2> 
+<div class="cars"> 
+<div class="car"> 
+<h3>Toyota Supra</h3> 
+<img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8" alt="Toyota Supra"> 
+</div> 
+<div class="car"> 
+<h3>Nissan Skyline</h3> 
+<img src="https://images.unsplash.com/photo-1493238792000-8113da705763" alt="Nissan Skyline"> 
+</div> 
+<div class="car"> 
+<h3>Mazda RX-7</h3> 
+<img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d" alt="Mazda RX-7"> 
+</div> 
+</div> 
+<p> R3 three iconic Japanese sports cars. Learn about their history, specifications, and performance. </p> 
+</section> 
+
+<article> 
+<h2>Featured Cars</h2> 
+<table> 
+<tr> <th>Car</th> <th>Engine</th> <th>Horsepower</th> <th>Drivetrain</th> </tr> 
+<tr> <td>Toyota Supra</td> <td>2JZ-GTE</td> <td>320-1000+ HP</td> <td>RWD</td> </tr> 
+<tr> <td>Nissan Skyline GT-R</td> <td>RB26DETT</td> <td>280-600+ HP</td> <td>AWD</td> </tr> 
+<tr> <td>Mazda RX-7</td> <td>13B-REW</td> <td>255-350 HP</td> <td>RWD</td> </tr> 
+</table> 
+</article> 
+
+<form> 
+<b>Search Form</b> 
+<input type="text" placeholder="Type here..."> 
+<input type="submit" value="Search"> 
+</form> 
+
+<div class="video"> 
+<h3>&lt;iframe&gt; Embedded Media</h3> 
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="R3 Car Video"></iframe> 
+<h3>R3s Cars Video</h3> 
+</div> 
+</main> 
+
+<aside> 
+<h2>Quick Links</h2> 
+<ul> <li>Supra</li> <li>Skyline</li> <li>RX-7</li> <li>Gallery</li> <li>Contact</li> </ul> 
+<h2>R3 Facts</h2> 
+<ul> <li></li> <li>R3 cars are known for performance.</li> <li>Japan has a strong car culture.</li> <li>These cars are popular worldwide.</li> </ul> 
+
+<h2>Location</h2> 
+<iframe src="https://maps.app.goo.gl/a1wqTPeAEk7prhJ5A" width="100%" height="150"></iframe> 
+</aside> 
+</div> 
+
+
+<footer> 
+<p> © 2026 R3's Car Shop. All rights reserved. </p> 
+<p> Thank you for visiting our R3 car website! </p> 
+</footer> 
+</div> 
+</body> 
+</html>
